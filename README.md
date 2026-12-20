@@ -2,6 +2,8 @@
 
 > A DevTools tab for API work: record every XHR and fetch call, see the waterfall and stats, copy any request as cURL, Python, PowerShell or JavaScript, and generate an OpenAPI spec from real traffic. Secrets are masked by default.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/api-recorder](https://github.com/Imudaypamu/api-recorder)
+
 **API Recorder** is a Microsoft Edge and Google Chrome extension for data engineers and front-end developers who reverse-engineer, debug or script against web APIs. It adds an **API Recorder** tab to DevTools that shows only the API calls (no images, fonts or scripts). Each call can become code you can run.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![DevTools](https://img.shields.io/badge/UI-DevTools%20panel-6a4ce2)
@@ -122,5 +124,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/api-recorder](https://github.com/Imudaypamu/api-recorder)
 <!-- common:end -->

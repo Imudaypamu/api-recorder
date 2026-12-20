@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-20
+
+- Credits: the extension's pages, README and manifest now show © 2026 Imudaypamu with a link to the source on GitHub. No feature changes.
+
 ## 1.0.0
 
 - First release: an **API Recorder** tab in DevTools that records XHR and fetch calls, plus a standalone HAR viewer from the toolbar button.
